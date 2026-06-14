@@ -1,0 +1,13 @@
+{
+  "name": "titanic-stats",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "stats": "node index.js"
+  },
+  "keywords": [],
+  "author": "RozhR",
+  "license": "ISC",
+  "description": "Titanic stats"
+}
